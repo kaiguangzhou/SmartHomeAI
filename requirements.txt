@@ -1,0 +1,12 @@
+# Python 3.12 x64. Use CPU wheels on Windows/Linux x86-64.
+--extra-index-url https://download.pytorch.org/whl/cpu
+PyQt5==5.15.11
+pyqtgraph==0.13.7
+numpy==1.26.4
+pandas==2.2.3
+requests>=2.32.4,<3
+qrcode==8.2
+torch==2.7.1+cpu ; sys_platform == "win32" or (sys_platform == "linux" and platform_machine == "x86_64")
+torch==2.7.1 ; sys_platform == "darwin" or (sys_platform == "linux" and platform_machine != "x86_64")
+matplotlib==3.10.3
+scikit-learn==1.6.1

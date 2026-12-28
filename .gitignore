@@ -1,0 +1,39 @@
+# Python environments and cache
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Generated build outputs and local IDE settings
+build/
+dist/
+*.spec
+*.exe
+*.lnk
+*.zip
+.vscode/
+.idea/
+graphify-out/
+logs/
+*.log
+*.tmp
+
+# Local credentials / user data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite3*
+!data/weather.sqlite3
+*.db
+
+# Re-training outputs (keep the bundled HCM and assistant models)
+models/run/
+evaluation/run/
+evaluation/check/
