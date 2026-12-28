@@ -1,0 +1,116 @@
+[
+  {
+    "label": "TEST ONLY",
+    "weather_code": 0,
+    "is_day": 1,
+    "local_time": "06:05",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "sunrise"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 0,
+    "is_day": 1,
+    "local_time": "12:00",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "sunny_day"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 3,
+    "is_day": 1,
+    "local_time": "12:00",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "cloudy_day"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 61,
+    "is_day": 1,
+    "local_time": "12:00",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "rain_day"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 95,
+    "is_day": 1,
+    "local_time": "12:00",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "storm_day"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 0,
+    "is_day": 1,
+    "local_time": "17:55",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "sunset"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 0,
+    "is_day": 0,
+    "local_time": "22:00",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "clear_night"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 3,
+    "is_day": 0,
+    "local_time": "22:00",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "cloudy_night"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 81,
+    "is_day": 0,
+    "local_time": "22:00",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "rain_night"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 99,
+    "is_day": 0,
+    "local_time": "22:00",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "storm_night"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 63,
+    "is_day": 1,
+    "local_time": "06:05",
+    "sunrise": "06:00",
+    "sunset": "18:00",
+    "expected_background": "rain_day"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": null,
+    "is_day": 0,
+    "local_time": "22:00",
+    "expected_behavior": "neutral theme; Unknown weather"
+  },
+  {
+    "label": "TEST ONLY",
+    "weather_code": 3,
+    "is_day": 1,
+    "local_time": "12:00",
+    "stale": true,
+    "expected_behavior": "retain cache; show stale; disable dependent auto rules"
+  }
+]

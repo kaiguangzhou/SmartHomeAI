@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="mist" x2="0" y2="1">
+      <stop stop-color="#f3f9ff"/><stop offset="1" stop-color="#95b6d2"/>
+    </linearGradient>
+  </defs>
+  <path d="M25 74a19 19 0 0 1 6-37 30 30 0 0 1 56-1 20 20 0 0 1 10 38Z" fill="url(#mist)"/>
+  <g stroke="#c5d8e8" fill="none" stroke-linecap="round" stroke-width="6">
+    <path d="M10 83h68m14 0h21M27 96h91M14 109h33m14 0h35"/>
+  </g>
+</svg>

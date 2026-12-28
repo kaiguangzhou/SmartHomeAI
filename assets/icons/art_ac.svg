@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><defs>
+<linearGradient id="top" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#e7ecff"/><stop offset="1" stop-color="#a1a5e5"/></linearGradient>
+<linearGradient id="side" x1="0" x2=".5" y1="0" y2="1"><stop stop-color="#bbbeff"/><stop offset="1" stop-color="#6055ae"/></linearGradient>
+<linearGradient id="flap" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e5e0ff"/><stop offset="1" stop-color="#8ca5ec"/></linearGradient></defs>
+<g transform="translate(1 6) skewY(-6)">
+<rect x="11" y="31" width="112" height="56" rx="11" fill="url(#side)"/>
+<rect x="4" y="27" width="112" height="55" rx="10" fill="url(#top)" stroke="#eff9ff" stroke-width="1.5"/>
+<path d="M10 75L17 65H104L111 75Z" fill="#242e61"/>
+<path d="M14 73H108L105 78H11Z" fill="url(#flap)"/>
+<path d="M14 70H106" stroke="#747dc6" stroke-width="2"/>
+<path d="M55 48h10" stroke="#878fab" stroke-width="3" stroke-linecap="round"/>
+<circle cx="100" cy="48" r="2.7" fill="#11b9aa"/>
+<path d="M12 37h92" stroke="#fff" stroke-width="2" opacity=".8"/>
+</g></svg>

@@ -1,0 +1,40 @@
+QWidget { color: @INK; }
+QLabel, QScrollArea, QStackedWidget, QListWidget {
+    background: transparent; border: none;
+}
+QToolTip {
+    color: @INK; background-color: @PANEL;
+    border: 1px solid @BLUE; padding: 7px 5px;
+}
+QLineEdit {
+    background-color: @NAVY; color: @INK;
+    border: 1px solid @SOFT; border-radius: 5px;
+    padding: 5px 8px; selection-background-color: #3167ca;
+}
+QLineEdit:focus { border: 1px solid @BLUE; }
+QScrollBar:vertical { background: transparent; width: 6px; margin: 2px 0px; }
+QScrollBar::handle:vertical { background: rgba(174,199,255,85); min-height: 28px; border-radius: 3px; }
+QScrollBar::handle:vertical:hover { background: rgba(174,199,255,160); }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: transparent; }
+QDialog { background-color: @PANEL; }
+QMessageBox { background-color: @PANEL; }
+QMessageBox QPushButton { background-color: @PRIMARY; border-radius: 8px; padding: 8px 18px; }
+QComboBox, QSpinBox, QTimeEdit, QDateEdit {
+    background: @NAVY; border: 1px solid rgba(187,213,255,65);
+    padding: 4px 8px; color:@INK; font-size:13px; border-radius:5px;
+}
+QSpinBox QLineEdit, QDateEdit QLineEdit { background:transparent; border:none; padding:0; }
+QComboBox:focus, QSpinBox:focus, QDateEdit:focus, QComboBox:hover, QDateEdit:hover, QSpinBox:hover { border:1px solid @BLUE; }
+QComboBox QAbstractItemView, QCalendarWidget, QCalendarWidget QTableView,
+QCalendarWidget QWidget { background:@PANEL; color:@INK; selection-background-color:@PRIMARY; }
+QCalendarWidget QToolButton { background:@PANEL; color:@INK; }
+QTableView { background:transparent; alternate-background-color:rgba(150,185,255,17);
+border:none; selection-background-color:@PRIMARY; color:@INK; }
+QHeaderView { background:transparent; }
+QHeaderView::section { background:@NAVY; color:@BLUE; font-size:13px; padding:8px 1px; border:none; }
+QScrollBar:horizontal { background:transparent; height:8px; }
+QScrollBar::handle:horizontal { background:rgba(190,215,255,100); min-width:23px; border-radius:4px; }
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {width:0;}
+QProgressBar {background:@NAVY;border:none; border-radius:3px;}
+QProgressBar::chunk { background:@MINT; border-radius:3px; }

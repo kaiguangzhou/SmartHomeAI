@@ -1,0 +1,135 @@
+{
+  "timezone": "Asia/Ho_Chi_Minh",
+  "backgrounds": {
+    "sunrise": {
+      "path": "assets/backgrounds/sunrise.jpg",
+      "palette": [
+        "#344A78",
+        "#E8A08B",
+        "#FCD49F",
+        "#A7D7EB",
+        "#FFDBB0"
+      ]
+    },
+    "sunny_day": {
+      "path": "assets/backgrounds/sunny_day.jpg",
+      "palette": [
+        "#2169A5",
+        "#78C7E8",
+        "#D8F5FC",
+        "#21C7E9",
+        "#F6FCFF"
+      ]
+    },
+    "cloudy_day": {
+      "path": "assets/backgrounds/cloudy_day.jpg",
+      "palette": [
+        "#34485E",
+        "#829DB3",
+        "#C1D3E0",
+        "#7CB2CE",
+        "#D2E4EE"
+      ]
+    },
+    "rain_day": {
+      "path": "assets/backgrounds/rain_day.jpg",
+      "palette": [
+        "#1E334C",
+        "#476980",
+        "#7798AC",
+        "#58B2D1",
+        "#B1D7E1"
+      ]
+    },
+    "storm_day": {
+      "path": "assets/backgrounds/storm_day.jpg",
+      "palette": [
+        "#151C35",
+        "#3B4668",
+        "#6A7394",
+        "#7C8DE0",
+        "#B7C2F3"
+      ]
+    },
+    "sunset": {
+      "path": "assets/backgrounds/sunset.jpg",
+      "palette": [
+        "#292C65",
+        "#A85B8C",
+        "#F5AA7E",
+        "#D184D7",
+        "#FFC39B"
+      ]
+    },
+    "clear_night": {
+      "path": "assets/backgrounds/clear_night.jpg",
+      "palette": [
+        "#080F27",
+        "#152A53",
+        "#283D76",
+        "#4289E8",
+        "#AE9CFD"
+      ]
+    },
+    "cloudy_night": {
+      "path": "assets/backgrounds/cloudy_night.jpg",
+      "palette": [
+        "#0B1327",
+        "#222D45",
+        "#43546E",
+        "#638EBE",
+        "#A4B7D8"
+      ]
+    },
+    "rain_night": {
+      "path": "assets/backgrounds/rain_night.jpg",
+      "palette": [
+        "#071326",
+        "#1B3550",
+        "#344A68",
+        "#3FA9D7",
+        "#A3B8F0"
+      ]
+    },
+    "storm_night": {
+      "path": "assets/backgrounds/storm_night.jpg",
+      "palette": [
+        "#090D24",
+        "#232749",
+        "#3D3D6A",
+        "#7769E6",
+        "#B3A8FF"
+      ]
+    }
+  },
+  "transition_ms": 600,
+  "animation_fps_max": 30,
+  "weather_refresh_minutes": 10,
+  "twilight_window_minutes": 30,
+  "fallback": "clear_night",
+  "theme_override": [
+    "auto",
+    "light",
+    "dark"
+  ],
+  "note": "Suggested settings only; use API data for live weather and actual sunrise/sunset. Never fabricate values.",
+  "presentation": {
+    "style": "professional_navy_slate_cyan",
+    "day_navy_overlay_opacity_range": [
+      0.15,
+      0.3
+    ],
+    "night_navy_overlay_opacity_range": [
+      0.05,
+      0.2
+    ],
+    "reduce_saturation_for": [
+      "sunrise",
+      "sunset",
+      "storm_day",
+      "storm_night"
+    ],
+    "no_pink_neon": true,
+    "note": "Suggested render-time styling; original backgrounds retained."
+  }
+}

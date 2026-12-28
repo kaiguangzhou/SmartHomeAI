@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="shell" x1=".2" y1="0" x2=".85" y2=".97"><stop stop-color="#eafdff"/><stop offset=".3" stop-color="#75dfff"/><stop offset=".7" stop-color="#3d81e4"/><stop offset="1" stop-color="#204bc6"/></linearGradient>
+<radialGradient id="well" cx=".45" cy=".65" r=".64"><stop stop-color="#57cbfa"/><stop offset=".75" stop-color="#245dbd"/><stop offset="1" stop-color="#122574"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="55" fill="url(#shell)" stroke="#aeebff" stroke-width="1.5"/>
+<circle cx="64" cy="64" r="49" fill="url(#well)" stroke="#c8f2ff" stroke-width="2"/>
+<circle cx="64" cy="64" r="45" stroke="#4780e3" stroke-width="1.5" fill="none"/>
+</svg>
